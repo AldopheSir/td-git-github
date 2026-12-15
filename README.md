@@ -1,5 +1,5 @@
 # Club cybersecurite 
-Bienvenue dans le depot du club cybersecurite.
+Bienvenue au club des passionnés du numérique.
 ##Objectif
 Apprendre a collaborer avec Git et GitHub
 ## Activites
